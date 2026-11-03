@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F3864">
+<meta name="mobile-web-app-capable" content="yes">
+<title>파주 1센터</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  html, body { margin: 0; height: 100%; background: #F4F6FA; overflow: hidden; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  #msg { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+         font: 15px/1.5 sans-serif; color: #4B5263; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<div id="msg">불러오는 중…</div>
+<!-- 파주 1센터 현장앱 (Apps Script 웹앱, 접근: 모든 사용자). 페이지 안에 넣어 상단 안내 문구 없이 보이게 함 -->
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbzttREwemYnP5jP2nVH0nkYzCllc6LxwmzvfPG-z9-WrEz7Ed0uC40d5Hgk5VHybBuC/exec"
+        allow="clipboard-read; clipboard-write; autoplay" title="파주 1센터 현장앱"></iframe>
+<script>
+  document.getElementById('app').addEventListener('load', function () { var m = document.getElementById('msg'); if (m) m.remove(); });
+</script>
+</body>
+</html>
